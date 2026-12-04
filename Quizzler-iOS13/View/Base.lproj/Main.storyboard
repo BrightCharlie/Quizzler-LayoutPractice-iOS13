@@ -58,6 +58,13 @@
                                     <action selector="answerButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="G21-Us-RLW"/>
                                 </connections>
                             </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KmK-0s-7it">
+                                <rect key="frame" x="20" y="44" width="374" height="75"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" red="0.99607843139999996" green="0.95294117649999999" blue="0.8862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" red="0.14509803921568626" green="0.17254901960784313" blue="0.29019607843137252" alpha="1" colorSpace="calibratedRGB"/>
@@ -66,6 +73,7 @@
                         <outlet property="falseButton" destination="tbn-vQ-GyC" id="bmF-g5-f3c"/>
                         <outlet property="progressBar" destination="TXm-qh-7Xg" id="6LT-R5-0AL"/>
                         <outlet property="questionLabel" destination="rSI-li-mhO" id="H1s-9n-KSi"/>
+                        <outlet property="scoreLabel" destination="KmK-0s-7it" id="bxN-TA-JWG"/>
                         <outlet property="trueButton" destination="oVw-Hl-IRe" id="30L-gT-LAb"/>
                     </connections>
                 </viewController>
